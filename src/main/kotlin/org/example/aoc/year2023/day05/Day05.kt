@@ -202,7 +202,7 @@ class LongRange(val start: Long, val size: Long) : Comparable<LongRange> {
 
     val end: Long = start + size - 1
 
-    private val comparator: Comparator<LongRange> = Comparator.comparingLong<LongRange?> { it.start }.thenComparingLong { it.end }
+    private val comparator: Comparator<LongRange?> = Comparator.comparingLong<LongRange?> { it?.start?:0 }.thenComparingLong { it?.end?:0 }
 
     companion object {
         fun List<LongRange>.sortAndMerge(): List<LongRange> {
