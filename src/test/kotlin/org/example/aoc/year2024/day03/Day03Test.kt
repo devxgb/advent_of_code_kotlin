@@ -6,7 +6,7 @@ import org.junit.jupiter.api.Test
 
 class Day03Test {
 
-    private val lines = InputReader().readTestInput("2024", "3")
+    private val lines = InputReader().readTestInput("2024", "03")
     private val day03 = Day03()
 
     @Test

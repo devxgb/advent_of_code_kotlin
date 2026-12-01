@@ -8,7 +8,7 @@ import org.junit.jupiter.api.Test
 
 class Day02Test {
 
-    private val testCaseLines = InputReader().readTestInput("2024", "2")
+    private val testCaseLines = InputReader().readTestInput("2024", "02")
     private val day02 = Day02()
 
     @Test
