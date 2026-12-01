@@ -93,7 +93,7 @@ open class AOCCreateStarterFile : DefaultTask() {
         print("Enter year: ")
         System.out.flush()
         val year = readln().toInt()
-        require(year in 2015..2025) { "Year out of range" }
+        require(year in 2015..2026) { "Year out of range" }
         return year.toString()
     }
 
