@@ -88,9 +88,9 @@ class Day10 {
 
             fun findLoopLength(): Int {
                 return runCatching {
-                      println("Starting North")
-                      findLoopLength(NORTH)
-                  }
+                    println("Starting North")
+                    findLoopLength(NORTH)
+                }
                   .recoverCatching {
                       println("Starting South")
                       findLoopLength(SOUTH)
@@ -133,9 +133,9 @@ class Day10 {
             fun countInside(): Int {
                 if (!isInsideMarked) {
                     runCatching {
-                          println("Starting North")
-                          traverseLoopAndMarkInside(NORTH)
-                      }
+                        println("Starting North")
+                        traverseLoopAndMarkInside(NORTH)
+                    }
                       .recoverCatching {
                           println("Starting South")
                           traverseLoopAndMarkInside(SOUTH)

@@ -35,18 +35,17 @@ class Day4 {
     }
 
     private fun parse(lines: List<String>): List<Card> {
-        val cards =
-          lines.map { line ->
-              val splitLine = line.split(":", "|").map { it.trim() }
-              require(splitLine.size == 3) { "size = " + splitLine.size }
-              val space = " +".toRegex()
-              require(splitLine[0].split(space).size == 2)
-              Card(
-                id = splitLine[0].split(space)[1].toInt(),
-                winningNumber = splitLine[1].split(space).map { it.toInt() }.toSet(),
-                number = splitLine[2].split(space).map { it.toInt() }.toSet(),
-              )
-          }
+        val cards = lines.map { line ->
+            val splitLine = line.split(":", "|").map { it.trim() }
+            require(splitLine.size == 3) { "size = " + splitLine.size }
+            val space = " +".toRegex()
+            require(splitLine[0].split(space).size == 2)
+            Card(
+              id = splitLine[0].split(space)[1].toInt(),
+              winningNumber = splitLine[1].split(space).map { it.toInt() }.toSet(),
+              number = splitLine[2].split(space).map { it.toInt() }.toSet(),
+            )
+        }
         require(cards.size > 1)
         require(cards.mapIndexed { i, card -> i + 1 == card.id }.all { it })
         require(cards.all { it.winningNumber.size == cards[0].winningNumber.size })

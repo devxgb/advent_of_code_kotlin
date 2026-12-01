@@ -27,103 +27,103 @@ class Day14Test {
 
         assertTiltNorth(
           """
-                ..
-                ..
+          ..
+          ..
           """
             .trimIndent(),
           """
-                ..
-                ..
-          """
-            .trimIndent(),
-        )
-        assertTiltNorth(
-          """
-                ..
-                ##
-          """
-            .trimIndent(),
-          """
-                ..
-                ##
+          ..
+          ..
           """
             .trimIndent(),
         )
         assertTiltNorth(
           """
-                OO
-                ..
+          ..
+          ##
           """
             .trimIndent(),
           """
-                OO
-                ..
-          """
-            .trimIndent(),
-        )
-        assertTiltNorth(
-          """
-                ..
-                OO
-          """
-            .trimIndent(),
-          """
-                OO
-                ..
+          ..
+          ##
           """
             .trimIndent(),
         )
         assertTiltNorth(
           """
-                .O
-                OO
+          OO
+          ..
           """
             .trimIndent(),
           """
-                OO
-                .O
-          """
-            .trimIndent(),
-        )
-        assertTiltNorth(
-          """
-                ...
-                O.O
-                .OO
-          """
-            .trimIndent(),
-          """
-                OOO
-                ..O
-                ...
+          OO
+          ..
           """
             .trimIndent(),
         )
         assertTiltNorth(
           """
-                ..O
-                .OO
-                OOO
+          ..
+          OO
           """
             .trimIndent(),
           """
-                OOO
-                .OO
-                ..O
+          OO
+          ..
           """
             .trimIndent(),
         )
         assertTiltNorth(
           """
-                .#.
-                ..#
-                OOO
+          .O
+          OO
           """
             .trimIndent(),
           """
-                O#.
-                .O#
-                ..O
+          OO
+          .O
+          """
+            .trimIndent(),
+        )
+        assertTiltNorth(
+          """
+          ...
+          O.O
+          .OO
+          """
+            .trimIndent(),
+          """
+          OOO
+          ..O
+          ...
+          """
+            .trimIndent(),
+        )
+        assertTiltNorth(
+          """
+          ..O
+          .OO
+          OOO
+          """
+            .trimIndent(),
+          """
+          OOO
+          .OO
+          ..O
+          """
+            .trimIndent(),
+        )
+        assertTiltNorth(
+          """
+          .#.
+          ..#
+          OOO
+          """
+            .trimIndent(),
+          """
+          O#.
+          .O#
+          ..O
           """
             .trimIndent(),
         )
@@ -137,17 +137,17 @@ class Day14Test {
 
         assertCalculateLoadNorth(
           """
-                OOOO.#.O..
-                OO..#....#
-                OO..O##..O
-                O..#.OO...
-                ........#.
-                ..#....#.#
-                ..O..#.O.O
-                ..O.......
-                #....###..
-                #....#....
-            """
+          OOOO.#.O..
+          OO..#....#
+          OO..O##..O
+          O..#.OO...
+          ........#.
+          ..#....#.#
+          ..O..#.O.O
+          ..O.......
+          #....###..
+          #....#....
+          """
             .trimIndent(),
           136,
         )

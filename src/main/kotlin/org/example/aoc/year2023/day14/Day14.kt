@@ -59,7 +59,7 @@ class Day14 {
                       else -> throw IllegalArgumentException()
                   }
               }
-          }
+          },
         )
     }
 
@@ -144,7 +144,7 @@ class Day14 {
                   Platform(Platform(Platform(this.tiltNorth().matrix.rotateClockWise()).tiltNorth().matrix.rotateClockWise()).tiltNorth().matrix.rotateClockWise())
                     .tiltNorth()
                     .matrix
-                    .rotateClockWise()
+                    .rotateClockWise(),
                 )
             }
 

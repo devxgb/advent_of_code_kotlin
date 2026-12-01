@@ -30,11 +30,10 @@ class Day12 {
 
     fun part2(lines: List<String>): Long {
         val inputList = parse(lines)
-        val modifiedInputList =
-          inputList.map { (records, contiguousActiveGroups) ->
-              (records + arrayOf(null) + records + arrayOf(null) + records + arrayOf(null) + records + arrayOf(null) + records) to
-                (contiguousActiveGroups + contiguousActiveGroups + contiguousActiveGroups + contiguousActiveGroups + contiguousActiveGroups)
-          }
+        val modifiedInputList = inputList.map { (records, contiguousActiveGroups) ->
+            (records + arrayOf(null) + records + arrayOf(null) + records + arrayOf(null) + records + arrayOf(null) + records) to
+              (contiguousActiveGroups + contiguousActiveGroups + contiguousActiveGroups + contiguousActiveGroups + contiguousActiveGroups)
+        }
 
         val comparatorRecordSize = comparingInt<Pair<List<Boolean?>, List<Int>>> { (records, _) -> records.size }
         val comparatorGroupSize = comparingInt<Pair<List<Boolean?>, List<Int>>> { (_, groups) -> groups.size }
@@ -55,19 +54,18 @@ class Day12 {
     }
 
     companion object {
-        private fun parse(lines: List<String>): List<Pair<List<Boolean?>, List<Int>>> =
-          lines.map { line ->
-              val splitLine = line.split(" ")
-              require(splitLine.size == 2)
-              splitLine[0].map {
-                  when (it) {
-                      '#' -> true
-                      '.' -> false
-                      '?' -> null
-                      else -> throw IllegalArgumentException()
-                  }
-              } to splitLine[1].split(",").map { it.toInt() }
-          }
+        private fun parse(lines: List<String>): List<Pair<List<Boolean?>, List<Int>>> = lines.map { line ->
+            val splitLine = line.split(" ")
+            require(splitLine.size == 2)
+            splitLine[0].map {
+                when (it) {
+                    '#' -> true
+                    '.' -> false
+                    '?' -> null
+                    else -> throw IllegalArgumentException()
+                }
+            } to splitLine[1].split(",").map { it.toInt() }
+        }
 
         private fun findNumberOfPossibleArrangement(records: List<Boolean?>, contiguousActiveGroups: List<Int>, cache: Cache): Long {
             return cache.getOrPut(records to contiguousActiveGroups) {

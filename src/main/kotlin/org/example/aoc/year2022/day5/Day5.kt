@@ -43,7 +43,7 @@ fun processInput(lines: List<String>): Pair<ContainerStack, List<Move>> {
                   if (line[i] != ' ') stack.addLast(line[i])
                   stack
               }
-          }
+          },
       )
 
     val moves =
