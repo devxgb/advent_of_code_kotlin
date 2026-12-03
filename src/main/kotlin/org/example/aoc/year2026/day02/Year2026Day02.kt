@@ -21,12 +21,12 @@ class Year2026Day02 {
         require(lines.size == 1)
         val eachCount = lines[0].map { wayPointAToI(it) }.groupingBy { it }.eachCount()
         val wc = WaypointCalculator(0, 6)
-        repeat(eachCount.getOrDefault(0,0)) { wc.advance(0) }
-        repeat(eachCount.getOrDefault(5,0)) { wc.advance(5) }
-        repeat(eachCount.getOrDefault(4,0)) { wc.advance(4) }
-        repeat(eachCount.getOrDefault(3,0)) { wc.advance(3) }
-        repeat(eachCount.getOrDefault(2,0)) { wc.advance(2) }
-        repeat(eachCount.getOrDefault(1,0)) { wc.advance(1) }
+        repeat(eachCount.getOrDefault(0, 0)) { wc.advance(0) }
+        repeat(eachCount.getOrDefault(5, 0)) { wc.advance(5) }
+        repeat(eachCount.getOrDefault(4, 0)) { wc.advance(4) }
+        repeat(eachCount.getOrDefault(3, 0)) { wc.advance(3) }
+        repeat(eachCount.getOrDefault(2, 0)) { wc.advance(2) }
+        repeat(eachCount.getOrDefault(1, 0)) { wc.advance(1) }
         return wc.travelled
     }
 
